@@ -1,0 +1,576 @@
+{
+  "iteration": 1,
+  "queries": [
+    "closed-loop neural stimulation representation writing motor cortex",
+    "causal perturbation closed-loop brain stimulation neural coding",
+    "bidirectional BCI intracortical stimulation neural state induction",
+    "cognitive prosthetic closed-loop decoding microstimulation",
+    "adaptive stimulation latent manifold neural representations"
+  ],
+  "paper_count": 58,
+  "top_paper_ids": [
+    "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+    "826329a36fd5ef22eee7445770280fa8e45c2859",
+    "2918a5e52a52a5710507cdcad23fba5d47e13416",
+    "7ca20f1ccec776dc277ecd67665722ca131ae77f",
+    "b6a1195421f0e830a546c6bb6e9451659ac32f58",
+    "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+    "158efbb6ebbb4b1fb217c2057e7019f07ada4bc2",
+    "37f6a0dd894b6e1b8aee32bbc5512fd95f89420d",
+    "05b397f24638a6f6d08c3f3805d4cecd78894d31",
+    "d3dcb9f28985c6bf80adb120b5a6576c4d46ca60"
+  ],
+  "synthesis": {
+    "core_themes": [
+      {
+        "theme": "causal_intervention",
+        "support_count": 24,
+        "evidence": [
+          {
+            "paper_id": "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+            "title": "An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of Neuronal Circuits for Closed-Loop Intervention",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "826329a36fd5ef22eee7445770280fa8e45c2859",
+            "title": "A prototype closed-loop brain\u2013machine interface for the study and treatment of pain",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "2918a5e52a52a5710507cdcad23fba5d47e13416",
+            "title": "Learning to control the brain through adaptive closed-loop patterned stimulation",
+            "year": 2020,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "7ca20f1ccec776dc277ecd67665722ca131ae77f",
+            "title": "Closed-loop control of theta oscillations enhances human hippocampal network connectivity",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b6a1195421f0e830a546c6bb6e9451659ac32f58",
+            "title": "Adaptive Closed-Loop Deep Brain Stimulator Coding Techniques for Target Detections in Parkinson\u2019s",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+            "title": "Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns *",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "158efbb6ebbb4b1fb217c2057e7019f07ada4bc2",
+            "title": "Functional and anatomical connectivity predict brain stimulation\u2019s mnemonic effects",
+            "year": 2023,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "37f6a0dd894b6e1b8aee32bbc5512fd95f89420d",
+            "title": "Deep Brain Stimulation Coding in Parkinson\u2019s: An Evolving Approach",
+            "year": 2021,
+            "source": "semantic_scholar"
+          }
+        ]
+      },
+      {
+        "theme": "closed_loop_control",
+        "support_count": 23,
+        "evidence": [
+          {
+            "paper_id": "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+            "title": "An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of Neuronal Circuits for Closed-Loop Intervention",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "826329a36fd5ef22eee7445770280fa8e45c2859",
+            "title": "A prototype closed-loop brain\u2013machine interface for the study and treatment of pain",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "2918a5e52a52a5710507cdcad23fba5d47e13416",
+            "title": "Learning to control the brain through adaptive closed-loop patterned stimulation",
+            "year": 2020,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "7ca20f1ccec776dc277ecd67665722ca131ae77f",
+            "title": "Closed-loop control of theta oscillations enhances human hippocampal network connectivity",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b6a1195421f0e830a546c6bb6e9451659ac32f58",
+            "title": "Adaptive Closed-Loop Deep Brain Stimulator Coding Techniques for Target Detections in Parkinson\u2019s",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+            "title": "Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns *",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "158efbb6ebbb4b1fb217c2057e7019f07ada4bc2",
+            "title": "Functional and anatomical connectivity predict brain stimulation\u2019s mnemonic effects",
+            "year": 2023,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "37f6a0dd894b6e1b8aee32bbc5512fd95f89420d",
+            "title": "Deep Brain Stimulation Coding in Parkinson\u2019s: An Evolving Approach",
+            "year": 2021,
+            "source": "semantic_scholar"
+          }
+        ]
+      },
+      {
+        "theme": "clinical_translation",
+        "support_count": 21,
+        "evidence": [
+          {
+            "paper_id": "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+            "title": "An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of Neuronal Circuits for Closed-Loop Intervention",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "2918a5e52a52a5710507cdcad23fba5d47e13416",
+            "title": "Learning to control the brain through adaptive closed-loop patterned stimulation",
+            "year": 2020,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "7ca20f1ccec776dc277ecd67665722ca131ae77f",
+            "title": "Closed-loop control of theta oscillations enhances human hippocampal network connectivity",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b6a1195421f0e830a546c6bb6e9451659ac32f58",
+            "title": "Adaptive Closed-Loop Deep Brain Stimulator Coding Techniques for Target Detections in Parkinson\u2019s",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "158efbb6ebbb4b1fb217c2057e7019f07ada4bc2",
+            "title": "Functional and anatomical connectivity predict brain stimulation\u2019s mnemonic effects",
+            "year": 2023,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "37f6a0dd894b6e1b8aee32bbc5512fd95f89420d",
+            "title": "Deep Brain Stimulation Coding in Parkinson\u2019s: An Evolving Approach",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "05b397f24638a6f6d08c3f3805d4cecd78894d31",
+            "title": "Neurophysiological effects of targeting sleep spindles with closed-loop auditory stimulation",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "d3dcb9f28985c6bf80adb120b5a6576c4d46ca60",
+            "title": "Controlling pallidal oscillations in real-time in Parkinson\u2019s disease using evoked interference deep brain stimulation (eiDBS): Proof of concept in the human",
+            "year": 2021,
+            "source": "semantic_scholar"
+          }
+        ]
+      },
+      {
+        "theme": "representation_writing",
+        "support_count": 8,
+        "evidence": [
+          {
+            "paper_id": "826329a36fd5ef22eee7445770280fa8e45c2859",
+            "title": "A prototype closed-loop brain\u2013machine interface for the study and treatment of pain",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+            "title": "Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns *",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "http://arxiv.org/abs/2507.07858v1",
+            "title": "OMiSO: Adaptive optimization of state-dependent brain stimulation to shape neural population states",
+            "year": 2025,
+            "source": "arxiv"
+          },
+          {
+            "paper_id": "4c1caaf015e8dab3c8a95c84bcf8b08bd2302a5f",
+            "title": "Parkinson\u2019s disease as a somato-cognitive action network disorder",
+            "year": 2026,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "464a4c581d9669777a9e0f96c576f02e2ce2a604",
+            "title": "The golden age of online readout: EEG-informed TMS from manual probing to closed-loop neuromodulation",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "5e464e4f7825c9f0eddb485697c1fe46fe650581",
+            "title": "Phase-specific Deep Brain Stimulation revisited: effects of stimulation on postural and kinetic tremor",
+            "year": 2022,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "bd83bba8e23b493bd3cba2d4e0cfbe2983981ecf",
+            "title": "Noninvasive deep brain stimulation using theta-burst transcranial magnetic-acoustic coupling to modulate cortical rhythms in Parkinsonian mice.",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "d3320d2c392ac056493ca87ed94fc2ac2cfe98fb",
+            "title": "Multi-Level Perception Systems in Fusion of Lifeforms: Classification, Challenges and Future Conceptions",
+            "year": 2026,
+            "source": "semantic_scholar_citation_chain"
+          }
+        ]
+      },
+      {
+        "theme": "bci_and_prosthetics",
+        "support_count": 7,
+        "evidence": [
+          {
+            "paper_id": "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+            "title": "An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of Neuronal Circuits for Closed-Loop Intervention",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+            "title": "Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns *",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "b023f066e991ecc074fb2c629edd2b185f135934",
+            "title": "33.5 Closed-Loop 100-Channel Highly-Scalable Retinal Implant with 1.02\u03bcW Analog ED-Based Adaptive-Threshold Spike Detection and Poisson-Coded Temporally Distributed Optogenetic Stimulation",
+            "year": 2024,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "5e464e4f7825c9f0eddb485697c1fe46fe650581",
+            "title": "Phase-specific Deep Brain Stimulation revisited: effects of stimulation on postural and kinetic tremor",
+            "year": 2022,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b829035bb10ea6b2ffb248db0825da2ded48180a",
+            "title": "High-frequency, low-energy organic event-based sensors for closed-loop neurostimulation",
+            "year": 2026,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "d3320d2c392ac056493ca87ed94fc2ac2cfe98fb",
+            "title": "Multi-Level Perception Systems in Fusion of Lifeforms: Classification, Challenges and Future Conceptions",
+            "year": 2026,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "http://arxiv.org/abs/2407.17756v1",
+            "title": "Preliminary Results of Neuromorphic Controller Design and a Parkinson's Disease Dataset Building for Closed-Loop Deep Brain Stimulation",
+            "year": 2024,
+            "source": "arxiv"
+          }
+        ]
+      }
+    ],
+    "methods": {
+      "stimulation_types": {
+        "optogenetic": 2,
+        "electrical": 15,
+        "magnetic": 3,
+        "ultrasound": 2
+      },
+      "recording_modalities": {
+        "intracortical": 4,
+        "eeg": 2,
+        "ecog": 1,
+        "calcium_imaging": 2,
+        "fmri": 1
+      }
+    },
+    "converging_findings": [
+      {
+        "claim": "Multiple papers report performance or representational improvements under closed-loop or adaptive stimulation.",
+        "evidence": [
+          {
+            "paper_id": "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+            "title": "An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of Neuronal Circuits for Closed-Loop Intervention",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "7ca20f1ccec776dc277ecd67665722ca131ae77f",
+            "title": "Closed-loop control of theta oscillations enhances human hippocampal network connectivity",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b6a1195421f0e830a546c6bb6e9451659ac32f58",
+            "title": "Adaptive Closed-Loop Deep Brain Stimulator Coding Techniques for Target Detections in Parkinson\u2019s",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+            "title": "Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns *",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "158efbb6ebbb4b1fb217c2057e7019f07ada4bc2",
+            "title": "Functional and anatomical connectivity predict brain stimulation\u2019s mnemonic effects",
+            "year": 2023,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "37f6a0dd894b6e1b8aee32bbc5512fd95f89420d",
+            "title": "Deep Brain Stimulation Coding in Parkinson\u2019s: An Evolving Approach",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "05b397f24638a6f6d08c3f3805d4cecd78894d31",
+            "title": "Neurophysiological effects of targeting sleep spindles with closed-loop auditory stimulation",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "d3dcb9f28985c6bf80adb120b5a6576c4d46ca60",
+            "title": "Controlling pallidal oscillations in real-time in Parkinson\u2019s disease using evoked interference deep brain stimulation (eiDBS): Proof of concept in the human",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "4a3b19a45d0ed7c61693f348b3936e7823d02450",
+            "title": "Functional and anatomical connectivity predict brain stimulation\u2019s mnemonic effects",
+            "year": 2023,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "4c1caaf015e8dab3c8a95c84bcf8b08bd2302a5f",
+            "title": "Parkinson\u2019s disease as a somato-cognitive action network disorder",
+            "year": 2026,
+            "source": "semantic_scholar_citation_chain"
+          }
+        ]
+      },
+      {
+        "claim": "Causal perturbation framing appears repeatedly, but methodological rigor varies across modalities.",
+        "evidence": [
+          {
+            "paper_id": "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+            "title": "An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of Neuronal Circuits for Closed-Loop Intervention",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "826329a36fd5ef22eee7445770280fa8e45c2859",
+            "title": "A prototype closed-loop brain\u2013machine interface for the study and treatment of pain",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "2918a5e52a52a5710507cdcad23fba5d47e13416",
+            "title": "Learning to control the brain through adaptive closed-loop patterned stimulation",
+            "year": 2020,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "7ca20f1ccec776dc277ecd67665722ca131ae77f",
+            "title": "Closed-loop control of theta oscillations enhances human hippocampal network connectivity",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b6a1195421f0e830a546c6bb6e9451659ac32f58",
+            "title": "Adaptive Closed-Loop Deep Brain Stimulator Coding Techniques for Target Detections in Parkinson\u2019s",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+            "title": "Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns *",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "158efbb6ebbb4b1fb217c2057e7019f07ada4bc2",
+            "title": "Functional and anatomical connectivity predict brain stimulation\u2019s mnemonic effects",
+            "year": 2023,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "37f6a0dd894b6e1b8aee32bbc5512fd95f89420d",
+            "title": "Deep Brain Stimulation Coding in Parkinson\u2019s: An Evolving Approach",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "05b397f24638a6f6d08c3f3805d4cecd78894d31",
+            "title": "Neurophysiological effects of targeting sleep spindles with closed-loop auditory stimulation",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "d3dcb9f28985c6bf80adb120b5a6576c4d46ca60",
+            "title": "Controlling pallidal oscillations in real-time in Parkinson\u2019s disease using evoked interference deep brain stimulation (eiDBS): Proof of concept in the human",
+            "year": 2021,
+            "source": "semantic_scholar"
+          }
+        ]
+      }
+    ],
+    "conflicting_findings": [
+      {
+        "claim": "Reported gains are not uniform; some studies report limited or non-significant effects.",
+        "evidence_positive": [
+          {
+            "paper_id": "3d8f546f5a13ec914ee1672cb43c97b227f6233f",
+            "title": "An Intracortical Implantable Brain-Computer Interface for Telemetric Real-Time Recording and Manipulation of Neuronal Circuits for Closed-Loop Intervention",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "7ca20f1ccec776dc277ecd67665722ca131ae77f",
+            "title": "Closed-loop control of theta oscillations enhances human hippocampal network connectivity",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b6a1195421f0e830a546c6bb6e9451659ac32f58",
+            "title": "Adaptive Closed-Loop Deep Brain Stimulator Coding Techniques for Target Detections in Parkinson\u2019s",
+            "year": 2021,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "1a2ea932530cc30cf4d9a6839f396b0bacf39c7c",
+            "title": "Behavior-Reinforced Latent Alignment for Generating Functional Neural Spike Patterns *",
+            "year": 2025,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "158efbb6ebbb4b1fb217c2057e7019f07ada4bc2",
+            "title": "Functional and anatomical connectivity predict brain stimulation\u2019s mnemonic effects",
+            "year": 2023,
+            "source": "semantic_scholar_citation_chain"
+          },
+          {
+            "paper_id": "37f6a0dd894b6e1b8aee32bbc5512fd95f89420d",
+            "title": "Deep Brain Stimulation Coding in Parkinson\u2019s: An Evolving Approach",
+            "year": 2021,
+            "source": "semantic_scholar"
+          }
+        ],
+        "evidence_negative": [
+          {
+            "paper_id": "464a4c581d9669777a9e0f96c576f02e2ce2a604",
+            "title": "The golden age of online readout: EEG-informed TMS from manual probing to closed-loop neuromodulation",
+            "year": 2025,
+            "source": "semantic_scholar"
+          },
+          {
+            "paper_id": "b829035bb10ea6b2ffb248db0825da2ded48180a",
+            "title": "High-frequency, low-energy organic event-based sensors for closed-loop neurostimulation",
+            "year": 2026,
+            "source": "semantic_scholar_citation_chain"
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "papers_used": 25,
+      "with_abstract": 24
+    },
+    "confidence": 0.986,
+    "topic": "closed-loop stimulation for writing neural representations"
+  },
+  "critique": {
+    "issues": [
+      {
+        "severity": "high",
+        "issue": "Only a minority of papers directly discuss representation writing/encoding mechanisms.",
+        "why_it_matters": "The synthesis may overgeneralize from broader closed-loop stimulation studies."
+      }
+    ],
+    "missing_perspectives": [
+      "explicit neural representation writing evidence"
+    ],
+    "weaknesses": [
+      "limited representation-specific evidence"
+    ],
+    "causal_evidence_ratio": 0.433,
+    "off_domain_ratio": 0.0,
+    "representation_specific_ratio": 0.2,
+    "needs_more_search": true,
+    "criticality_score": 3.0
+  },
+  "gaps": [
+    {
+      "gap_id": "G10",
+      "gap": "Missing perspective: explicit neural representation writing evidence.",
+      "implication": "Current synthesis may be method-biased."
+    }
+  ],
+  "experiments": [
+    {
+      "experiment_id": "E1",
+      "topic": "closed-loop stimulation for writing neural representations",
+      "hypothesis": "Closed-loop stimulation targeting latent manifold coordinates causally improves write-in of task-specific neural representations compared with sham stimulation.",
+      "method": "In non-human primate motor cortex, fit online latent-space decoder from intracortical recordings; deliver phase-locked microstimulation toward target manifold states; include randomized sham blocks and blinded decoding metrics.",
+      "gap_alignment": "G10",
+      "why_it_fills_gap": "Directly targets a missing causal/translation/robustness dimension identified by the critic.",
+      "expected_outcome": "Targeted blocks show stronger alignment to desired representation axes and improved behavioral readout versus sham."
+    },
+    {
+      "experiment_id": "E2",
+      "topic": "closed-loop stimulation for writing neural representations",
+      "hypothesis": "Representation writing efficacy depends on recording modality and temporal fidelity.",
+      "method": "Compare intracortical, ECoG, and EEG-driven closed-loop controllers in matched tasks; keep stimulation policy class fixed and evaluate transfer/generalization.",
+      "gap_alignment": "G10",
+      "why_it_fills_gap": "Directly targets a missing causal/translation/robustness dimension identified by the critic.",
+      "expected_outcome": "Higher-fidelity recordings yield tighter control, but robust low-dimensional targets may transfer to less invasive modalities."
+    },
+    {
+      "experiment_id": "E3",
+      "topic": "closed-loop stimulation for writing neural representations",
+      "hypothesis": "Closed-loop effects on neural representations are circuit-specific rather than global arousal effects.",
+      "method": "Combine optogenetic perturbation of candidate pathways with adaptive electrical stimulation in rodents performing cognitive tasks; include counterbalanced pathway targeting and causal mediation analysis.",
+      "gap_alignment": "G10",
+      "why_it_fills_gap": "Directly targets a missing causal/translation/robustness dimension identified by the critic.",
+      "expected_outcome": "Representation changes localize to targeted pathways with predictable downstream behavioral shifts."
+    },
+    {
+      "experiment_id": "E4",
+      "topic": "closed-loop stimulation for writing neural representations",
+      "hypothesis": "Adaptive controller updates can preserve written representations over chronic implantation periods.",
+      "method": "Chronic bidirectional BCI over months; compare static versus adaptive controllers for maintaining target representational geometry and task performance.",
+      "gap_alignment": "G10",
+      "why_it_fills_gap": "Directly targets a missing causal/translation/robustness dimension identified by the critic.",
+      "expected_outcome": "Adaptive controller reduces representational drift and preserves behavioral benefit."
+    },
+    {
+      "experiment_id": "E5",
+      "topic": "closed-loop stimulation for writing neural representations",
+      "hypothesis": "Closed-loop representation-focused stimulation can enhance cognitive prosthetic function in human participants with implanted devices.",
+      "method": "Small intracranial clinical pilot with within-subject crossover between standard control and representation-writing policy; include safety, decoding stability, and causal task metrics.",
+      "gap_alignment": "G10",
+      "why_it_fills_gap": "Directly targets a missing causal/translation/robustness dimension identified by the critic.",
+      "expected_outcome": "Feasible safety profile and measurable gains in target cognitive/motor representations."
+    }
+  ],
+  "confidence": 0.641
+}

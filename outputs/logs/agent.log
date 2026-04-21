@@ -1,0 +1,27 @@
+2026-04-08 21:16:58,391 | INFO | Starting autonomous literature workflow
+2026-04-08 21:16:58,392 | INFO | Topic: closed-loop stimulation for writing neural representations
+2026-04-08 21:16:58,392 | INFO | Configured iterations: 3
+2026-04-08 21:16:58,392 | INFO | Initial plan created with 5 refined queries
+2026-04-08 21:16:58,392 | INFO | Refined question: How can closed-loop neural stimulation systems causally write or reshape neural representations relevant for behavior, especially in bidirectional BCI and cognitive prosthetics?
+2026-04-08 21:16:58,392 | INFO | === Iteration 1 ===
+2026-04-08 21:16:58,392 | INFO | Queries: ['closed-loop neural stimulation representation writing motor cortex', 'causal perturbation closed-loop brain stimulation neural coding', 'bidirectional BCI intracortical stimulation neural state induction', 'cognitive prosthetic closed-loop decoding microstimulation', 'adaptive stimulation latent manifold neural representations']
+2026-04-08 21:17:19,114 | INFO | Retrieved 58 papers before weak-result checks
+2026-04-08 21:17:19,121 | INFO | Saved intermediate record to /workspace/outputs/intermediate/iteration_1.json
+2026-04-08 21:17:19,121 | INFO | Iteration 1 summary: papers=58, confidence=0.641, criticality=3.000
+2026-04-08 21:17:19,121 | INFO | Need more search: True | Plateau detected: False
+2026-04-08 21:17:19,121 | INFO | Refined next-iteration queries: ['closed-loop neural stimulation representation writing motor cortex', 'causal perturbation closed-loop brain stimulation neural coding', 'bidirectional BCI intracortical stimulation neural state induction', 'cognitive prosthetic closed-loop decoding microstimulation', 'adaptive stimulation latent manifold neural representations', 'explicit neural representation writing evidence closed-loop neural stimulation']
+2026-04-08 21:17:19,121 | INFO | === Iteration 2 ===
+2026-04-08 21:17:19,121 | INFO | Queries: ['closed-loop neural stimulation representation writing motor cortex', 'causal perturbation closed-loop brain stimulation neural coding', 'bidirectional BCI intracortical stimulation neural state induction', 'cognitive prosthetic closed-loop decoding microstimulation', 'adaptive stimulation latent manifold neural representations', 'explicit neural representation writing evidence closed-loop neural stimulation']
+2026-04-08 21:17:21,872 | INFO | Retrieved 60 papers before weak-result checks
+2026-04-08 21:17:21,880 | INFO | Saved intermediate record to /workspace/outputs/intermediate/iteration_2.json
+2026-04-08 21:17:21,880 | INFO | Iteration 2 summary: papers=60, confidence=0.641, criticality=3.000
+2026-04-08 21:17:21,880 | INFO | Need more search: True | Plateau detected: True
+2026-04-08 21:17:21,880 | INFO | Refined next-iteration queries: ['closed-loop neural stimulation representation writing motor cortex', 'causal perturbation closed-loop brain stimulation neural coding', 'bidirectional BCI intracortical stimulation neural state induction', 'cognitive prosthetic closed-loop decoding microstimulation', 'adaptive stimulation latent manifold neural representations', 'explicit neural representation writing evidence closed-loop neural stimulation']
+2026-04-08 21:17:21,880 | INFO | === Iteration 3 ===
+2026-04-08 21:17:21,880 | INFO | Queries: ['closed-loop neural stimulation representation writing motor cortex', 'causal perturbation closed-loop brain stimulation neural coding', 'bidirectional BCI intracortical stimulation neural state induction', 'cognitive prosthetic closed-loop decoding microstimulation', 'adaptive stimulation latent manifold neural representations', 'explicit neural representation writing evidence closed-loop neural stimulation']
+2026-04-08 21:17:21,881 | INFO | Retrieved 60 papers before weak-result checks
+2026-04-08 21:17:21,888 | INFO | Saved intermediate record to /workspace/outputs/intermediate/iteration_3.json
+2026-04-08 21:17:21,888 | INFO | Iteration 3 summary: papers=60, confidence=0.641, criticality=3.000
+2026-04-08 21:17:21,888 | INFO | Need more search: True | Plateau detected: True
+2026-04-08 21:17:21,888 | INFO | Wrote report to /workspace/outputs/report.md
+2026-04-08 21:17:21,892 | INFO | Wrote machine-readable paper corpus to /workspace/outputs/papers.json
